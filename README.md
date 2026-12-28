@@ -1,4 +1,4 @@
-# 🌸 Species-Conditioned Flower Image Generator
+#  Species-Conditioned Flower Image Generator
 
 ![Python](https://img.shields.io/badge/Python-3-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-cGAN-ee4c2c)
@@ -8,13 +8,13 @@ A Conditional GAN built from scratch in PyTorch. Pick a flower class and the mod
 
 *Built for a Generative AI jury project (Problem Statement 53).*
 
-## ✨ Highlights
+##  Highlights
 - Class-conditioned generator and discriminator using label embeddings
 - Mismatched-label penalty, so the discriminator checks the class as well as realism
 - Exploratory data analysis of Oxford Flowers 102
 - Interactive `ipywidgets` panel for generating samples
 
-## 🧠 How it works
+##  How it works
 
 ```mermaid
 flowchart LR
@@ -27,7 +27,7 @@ flowchart LR
     D --> O[Real or fake?]
 ```
 
-## ⚙️ Training setup
+##  Training setup
 
 | Setting | Demo run | Full run |
 |---|---|---|
@@ -38,7 +38,7 @@ flowchart LR
 
 Both use 64×64 images, batch size 64, binary cross-entropy with logits and Adam (betas 0.5, 0.999).
 
-## 📊 Results
+##  Results
 
 Samples from the full run, showing the first 5 of the 102 classes. Each row is one class and each column a different noise sample.
 
@@ -52,17 +52,16 @@ The classes differ clearly in colour and shape, and samples vary within a class.
 
 The generator loss drops sharply at first. After about epoch 10 it rises while the discriminator loss falls, which suggests the discriminator is gradually gaining the upper hand.
 
-## 🚀 Run it
+##  Run it
 1. Open `FLOWER_GEN.ipynb` in [Google Colab](https://colab.research.google.com/).
 2. Select a GPU runtime.
 3. Run the cells in order. The dataset downloads automatically.
 
 The full 102-class training is in the last code cell.
 
-## 🔭 Next steps
+##  Next steps
 - Train for 100+ epochs at a higher resolution
 - Improve sample diversity and stability (for example, with DiffAugment or a WGAN-GP loss)
 - Measure image quality with FID on held-out data
 
-## 📝 Notes
-- The YOLOv8 cells use COCO weights, which have no flower class, so their scores do not measure flower quality.
+
